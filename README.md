@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh LD%20%7C%20羅德宸&fontSize=46&fontColor=F5F5F7&fontAlignY=42&desc=AI%20Researcher%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision%20%C2%B7%20Nano-Energy%20ML&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh%20LD%20%7C%20羅德宸&fontSize=44&fontColor=F5F5F7&fontAlignY=42&desc=AI%20Researcher%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20Computer%20Vision%20%C2%B7%20Nano-Energy%20ML&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
 </div>
 
 <!-- Typing Subtitle -->
