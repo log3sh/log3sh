@@ -1,11 +1,11 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh%20LD%20%7C%20羅德宸&fontSize=44&fontColor=F5F5F7&fontAlignY=42&desc=Applied%20ML%20%C2%B7%20DFT%20Transport%20Modeling%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Computer%20Vision&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh%20LD%20%7C%20羅德宸&fontSize=44&fontColor=F5F5F7&fontAlignY=42&desc=UAV%20Security%20%C2%B7%20Agentic%20AI%20%C2%B7%20DFT%20Transport%20Modeling%20%C2%B7%20Computer%20Vision&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
 </div>
 
 <!-- Typing Subtitle -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=0071E3&center=true&vCenter=true&width=640&lines=DFT+Transport+Modeling+%26+ML+for+Supercapacitors;Real-Time+Voice+Agents+%28n8n+%2B+Twilio+API%29;Hyperspectral+Imaging+%26+Diabetic+Retinopathy+CV;1%2C000%2B+Algorithmic+Problems+Solved+on+LeetCode" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=0071E3&center=true&vCenter=true&width=640&lines=UAV+Security%2C+RF+Fingerprinting+%26+Anti-Jamming;DFT+Transport+Modeling+%26+ML+for+Supercapacitors;Real-Time+Voice+Agents+%28n8n+%2B+Twilio+API%29;1%2C000%2B+Algorithmic+Problems+Solved+on+LeetCode" alt="Typing SVG" />
 </div>
 
 <!-- Links -->
@@ -26,11 +26,12 @@
 
 ### About
 
-Computer science researcher and systems builder working on physics-informed machine learning, computer vision, and autonomous agent architectures. My work focuses on taking analytical models from simulation and experimentation to deployed, measurable implementations.
+Computer science researcher and systems builder working across UAV/wireless security, autonomous AI agents, computer vision, and computational materials. I focus on taking analytical models from simulation and experimentation to deployed, measurable implementations.
 
-- **Computational Materials Research:** Authoring four manuscripts combining Density Functional Theory (DFT) transport property calculations with surrogate ML models for simulated supercapacitors, batteries, and semiconductor systems (targeting *Advanced Materials* and *Materials Today Physics*). Focused on physical descriptor engineering, out-of-distribution validation, and uncertainty quantification.
+- **UAV & Wireless Security:** Analyzing modern Counter-UAS and drone communication defense, including passive RF fingerprinting (STFT spectrograms and FHSS burst analysis), GNSS spoofing detection, adaptive anti-jamming, and GPS-denied swarm resilience.
+- **Computational Materials Research:** Authoring four manuscripts combining Density Functional Theory (DFT) transport property calculations with applied ML models for simulated supercapacitors, batteries, and semiconductor systems.
 - **Systems & AI Implementation:** Designing production-grade voice-enabled agentic workflows (n8n + Twilio API), RAG pipelines with structured evaluation, hyperspectral and retinal vision models, and real-time telemetry defense for critical infrastructure.
-- **Competitive & Practical Track Record:** 1st Prize at the Tamilathon Hackathon (real-time EV charger fleet defense) and 1,000+ algorithmic problems solved on LeetCode.
+- **Competitive Track Record:** 1st Prize at the Tamilathon Hackathon (real-time EV charger fleet defense) and 1,000+ algorithmic problems solved on LeetCode.
 - **Direction:** Applying for Fall 2027 Master's research in Taiwan (Computer Science / Semiconductors). Long-term, I aim to build autonomous software systems grounded in physical modeling and hardware-level engineering.
 - **Languages:** English, Tamil, Mandarin, Vietnamese, and Bahasa.
 - **Contact:** [thelogace@gmail.com](mailto:thelogace@gmail.com)
@@ -63,10 +64,10 @@ Computer science researcher and systems builder working on physics-informed mach
 <br/>
 
 **Research Domains & Environment**<br/>
+![UAV Security](https://img.shields.io/badge/UAV%20RF%20Fingerprinting%20%26%20C--UAS-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![DFT](https://img.shields.io/badge/DFT%20Transport%20Properties-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Supercapacitors](https://img.shields.io/badge/Supercapacitors%20%26%20Semiconductors-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Hyperspectral Imaging](https://img.shields.io/badge/Hyperspectral%20Imaging-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
-![UAV Security](https://img.shields.io/badge/UAV%20%26%20Wireless%20Security-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![VS Code](https://img.shields.io/badge/VS%20Code-1C1C1E?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 ![Colab](https://img.shields.io/badge/Google%20Colab-1C1C1E?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 ![Git](https://img.shields.io/badge/Git-1C1C1E?style=for-the-badge&logo=git&logoColor=F05032)
@@ -79,13 +80,13 @@ Computer science researcher and systems builder working on physics-informed mach
 
 | Project | Technical Scope & Implementation | Stack |
 | :--- | :--- | :--- |
-| **Supercapacitor ML & DFT Transport Modeling** | Coupled DFT-based transport property calculations with surrogate ML models across four active manuscripts. Engineered physical descriptors, out-of-distribution generalization benchmarks, and uncertainty quantification for simulated supercapacitors, batteries, and semiconductors. | Python, DFT, TensorFlow, Scikit-Learn |
+| **UAV Security & Counter-UAS Analytics** | Analyzing next-generation drone defense: passive RF fingerprinting via STFT spectrograms and FHSS burst segmentation, adaptive anti-jamming, GNSS spoofing detection, and resilient link modeling for GPS-denied UAV swarms. | Python, Signal Processing, ML, Wireless Security |
+| **Supercapacitor ML & DFT Transport Modeling** | Coupled DFT-based transport property calculations with applied ML models across four active manuscripts for simulated supercapacitors, batteries, and semiconductor systems. | Python, DFT, TensorFlow, Scikit-Learn |
 | **Voice-Enabled Agentic Chatbot** | Working telephony voice agent integrating Twilio API with n8n workflow orchestration. Handles real-time speech-to-intent routing, webhook state management, deterministic tool calling, and persistent conversational memory. | n8n, Twilio API, LLMs, Python |
 | **Diabetic Retinopathy Detection** | End-to-end deep learning pipeline for automated grading and lesion localization on retinal fundus images, incorporating preprocessing normalization, class-imbalance handling, and confusion-matrix evaluation. | Python, PyTorch, OpenCV |
 | **Hyperspectral Imaging Analysis** | Spectral-spatial feature extraction and dimensionality reduction pipelines designed for high-dimensional hyperspectral data classification and anomaly segmentation. | Python, Deep Learning, HSI |
 | **EV Charger Fleet Defense** | Real-time telemetry ingestion and anomaly detection system defending EV charging networks against spoofing and load-manipulation attacks. Won 1st Prize at the Tamilathon Hackathon. | Python, ML, Real-Time Telemetry |
 | **Agentic AI & RAG Systems** | Autonomous multi-step agent workflows and hybrid retrieval pipelines built with structured evaluation to track retrieval precision, groundedness, and latency. | Python, LLMs, RAG, Vector Search |
-| **Wireless & UAV Security** | Analytical modeling and simulation of wireless communication protocols and UAV network resilience under adversarial interference. | Python, Security, Wireless |
 
 ---
 
