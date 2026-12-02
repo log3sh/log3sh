@@ -32,7 +32,6 @@ Computer science researcher and systems builder working across UAV/wireless secu
 - **Computational Materials Research:** Authoring four manuscripts combining Density Functional Theory (DFT) transport property calculations with applied ML models for simulated supercapacitors, batteries, and semiconductor systems.
 - **Systems & AI Implementation:** Designing production-grade voice-enabled agentic workflows (n8n + Twilio API), RAG pipelines with structured evaluation, hyperspectral and retinal vision models, and real-time telemetry defense for critical infrastructure.
 - **Competitive Track Record:** 1st Prize at the Tamilathon Hackathon (real-time EV charger fleet defense) and 1,000+ algorithmic problems solved on LeetCode.
-- **Direction:** Applying for Fall 2027 Master's research in Taiwan (Computer Science / Semiconductors). Long-term, I aim to build autonomous software systems grounded in physical modeling and hardware-level engineering.
 - **Languages:** English, Tamil, Mandarin, Vietnamese, and Bahasa.
 - **Contact:** [thelogace@gmail.com](mailto:thelogace@gmail.com)
 
@@ -68,6 +67,7 @@ Computer science researcher and systems builder working across UAV/wireless secu
 ![DFT](https://img.shields.io/badge/DFT%20Transport%20Properties-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Supercapacitors](https://img.shields.io/badge/Supercapacitors%20%26%20Semiconductors-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Hyperspectral Imaging](https://img.shields.io/badge/Hyperspectral%20Imaging-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
+![OriginPro](https://img.shields.io/badge/OriginPro-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![VS Code](https://img.shields.io/badge/VS%20Code-1C1C1E?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 ![Colab](https://img.shields.io/badge/Google%20Colab-1C1C1E?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 ![Git](https://img.shields.io/badge/Git-1C1C1E?style=for-the-badge&logo=git&logoColor=F05032)
@@ -81,7 +81,7 @@ Computer science researcher and systems builder working across UAV/wireless secu
 | Project | Technical Scope & Implementation | Stack |
 | :--- | :--- | :--- |
 | **UAV Security & Counter-UAS Analytics** | Analyzing next-generation drone defense: passive RF fingerprinting via STFT spectrograms and FHSS burst segmentation, adaptive anti-jamming, GNSS spoofing detection, and resilient link modeling for GPS-denied UAV swarms. | Python, Signal Processing, ML, Wireless Security |
-| **Supercapacitor ML & DFT Transport Modeling** | Coupled DFT-based transport property calculations with applied ML models across four active manuscripts for simulated supercapacitors, batteries, and semiconductor systems. | Python, DFT, TensorFlow, Scikit-Learn |
+| **Supercapacitor ML & DFT Transport Modeling** | Coupled DFT-based transport property calculations with applied ML models across four active manuscripts for simulated supercapacitors, batteries, and semiconductor systems. | Python, DFT, OriginPro, TensorFlow, Scikit-Learn |
 | **Voice-Enabled Agentic Chatbot** | Working telephony voice agent integrating Twilio API with n8n workflow orchestration. Handles real-time speech-to-intent routing, webhook state management, deterministic tool calling, and persistent conversational memory. | n8n, Twilio API, LLMs, Python |
 | **Diabetic Retinopathy Detection** | End-to-end deep learning pipeline for automated grading and lesion localization on retinal fundus images, incorporating preprocessing normalization, class-imbalance handling, and confusion-matrix evaluation. | Python, PyTorch, OpenCV |
 | **Hyperspectral Imaging Analysis** | Spectral-spatial feature extraction and dimensionality reduction pipelines designed for high-dimensional hyperspectral data classification and anomaly segmentation. | Python, Deep Learning, HSI |
@@ -107,4 +107,6 @@ Computer science researcher and systems builder working across UAV/wireless secu
   <a href="https://leetcode.com/u/thelogesh/">
     <img src="https://leetcard.jacoblin.cool/thelogesh?theme=dark&font=Inter&ext=heatmap" alt="LeetCode Stats" />
   </a>
+  <br/><br/>
+  <img src="game.gif" alt="GitHub Contribution Space Shooter" width="85%" />
 </div>
