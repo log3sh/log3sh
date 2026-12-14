@@ -107,6 +107,4 @@ Computer science researcher and systems builder working across UAV/wireless secu
   <a href="https://leetcode.com/u/thelogesh/">
     <img src="https://leetcard.jacoblin.cool/thelogesh?theme=dark&font=Inter&ext=heatmap" alt="LeetCode Stats" />
   </a>
-  <br/><br/>
-  <img src="game.gif" alt="GitHub Contribution Space Shooter" width="85%" />
 </div>
