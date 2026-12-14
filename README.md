@@ -1,11 +1,11 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh%20LD%20%7C%20羅德宸&fontSize=44&fontColor=F5F5F7&fontAlignY=42&desc=UAV%20Security%20%C2%B7%20Agentic%20AI%20%C2%B7%20DFT%20%26%20Materials%20ML%20%C2%B7%20Computer%20Vision&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A0A0A,100:1C1C1E&height=170&section=header&text=Logesh%20LD%20%7C%20羅德宸&fontSize=44&fontColor=F5F5F7&fontAlignY=42&desc=UAV%20Security%20%C2%B7%20Agentic%20AI%20%C2%B7%20DFT%20Transport%20Modeling%20%C2%B7%20Computer%20Vision&descAlignY=68&descSize=14&descColor=A1A1A6" width="100%" />
 </div>
 
 <!-- Typing Subtitle -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=0071E3&center=true&vCenter=true&width=640&lines=UAV+Security%2C+RF+Fingerprinting+%26+Anti-Jamming;DFT+Transport+Modeling+%26+ML+for+Supercapacitors;Agentic+Chat+Workflows+%28n8n+%2B+Twilio+API%29;1%2C000%2B+Problems+Solved+on+LeetCode" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=0071E3&center=true&vCenter=true&width=640&lines=UAV+Security%2C+RF+Fingerprinting+%26+Anti-Jamming;DFT+Transport+Modeling+%26+ML+for+Supercapacitors;Real-Time+Voice+Agents+%28n8n+%2B+Twilio+API%29;1%2C000%2B+Algorithmic+Problems+Solved+on+LeetCode" alt="Typing SVG" />
 </div>
 
 <!-- Links -->
@@ -26,12 +26,12 @@
 
 ### About
 
-CS student at SRMIST, currently on an exchange semester at National Chung Cheng University (CCU) in Taiwan. I spend most of my time working on UAV and wireless security, machine learning for energy materials, computer vision, and agentic AI.
+Computer science researcher and systems builder working across UAV/wireless security, autonomous AI agents, computer vision, and computational materials. I focus on taking analytical models from simulation and experimentation to deployed, measurable implementations.
 
-- **UAV & Wireless Security:** Studying drone defense and Counter-UAS systems, including passive RF fingerprinting (STFT spectrograms and FHSS burst analysis), GNSS spoofing detection, anti-jamming, and GPS-denied swarm links.
-- **Materials ML & DFT:** Working on four manuscripts that combine DFT-based transport property calculations with ML models for simulated supercapacitors, batteries, and semiconductors.
-- **Projects:** Built an agentic chat system with n8n and the Twilio API, RAG pipelines, diabetic retinopathy and hyperspectral vision models, and an EV charger fleet monitor.
-- **Milestones:** 1st Prize at the Tamilathon Hackathon and 1,000+ problems solved on LeetCode.
+- **UAV & Wireless Security:** Analyzing modern Counter-UAS and drone communication defense, including passive RF fingerprinting (STFT spectrograms and FHSS burst analysis), GNSS spoofing detection, adaptive anti-jamming, and GPS-denied swarm resilience.
+- **Computational Materials Research:** Authoring four manuscripts combining Density Functional Theory (DFT) transport property calculations with applied ML models for simulated supercapacitors, batteries, and semiconductor systems.
+- **Systems & AI Implementation:** Designing production-grade voice-enabled agentic workflows (n8n + Twilio API), RAG pipelines with structured evaluation, hyperspectral and retinal vision models, and real-time telemetry defense for critical infrastructure.
+- **Competitive Track Record:** 1st Prize at the Tamilathon Hackathon (real-time EV charger fleet defense) and 1,000+ algorithmic problems solved on LeetCode.
 - **Languages:** English, Tamil, Mandarin, Vietnamese, and Bahasa.
 - **Contact:** [thelogace@gmail.com](mailto:thelogace@gmail.com)
 
@@ -41,7 +41,7 @@ CS student at SRMIST, currently on an exchange semester at National Chung Cheng 
 
 <div align="center">
 
-**ML & Data**<br/>
+**Machine Learning & Scientific Computing**<br/>
 ![Python](https://img.shields.io/badge/Python-1C1C1E?style=for-the-badge&logo=python&logoColor=3776AB)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-1C1C1E?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1C1C1E?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
@@ -52,17 +52,17 @@ CS student at SRMIST, currently on an exchange semester at National Chung Cheng 
 
 <br/>
 
-**Agents & Automation**<br/>
+**Agentic AI, Voice & Orchestration**<br/>
 ![n8n](https://img.shields.io/badge/n8n-1C1C1E?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Twilio](https://img.shields.io/badge/Twilio%20API-1C1C1E?style=for-the-badge&logo=twilio&logoColor=F22F46)
 ![Autonomous Agents](https://img.shields.io/badge/Autonomous%20Agents-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
-![RAG](https://img.shields.io/badge/RAG-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Gemini](https://img.shields.io/badge/Gemini-1C1C1E?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![LangChain](https://img.shields.io/badge/LangChain-1C1C1E?style=for-the-badge&logo=langchain&logoColor=38BDF8)
 
 <br/>
 
-**Domains & Tools**<br/>
+**Research Domains & Environment**<br/>
 ![UAV Security](https://img.shields.io/badge/UAV%20RF%20Fingerprinting%20%26%20C--UAS-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![DFT](https://img.shields.io/badge/DFT%20Transport%20Properties-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
 ![Supercapacitors](https://img.shields.io/badge/Supercapacitors%20%26%20Semiconductors-1C1C1E?style=for-the-badge&logoColor=F5F5F7)
@@ -76,17 +76,17 @@ CS student at SRMIST, currently on an exchange semester at National Chung Cheng 
 
 ---
 
-### Selected Work
+### Selected Research & Implementations
 
-| Project | What I Built / Studied | Stack |
+| Project | Technical Scope & Implementation | Stack |
 | :--- | :--- | :--- |
-| **UAV Security & Counter-UAS** | Passive RF fingerprinting using STFT spectrograms and FHSS burst segmentation, plus anti-jamming, GNSS spoofing detection, and GPS-denied swarm link analysis. | Python, Signal Processing, ML |
-| **Supercapacitor ML & DFT Transport** | DFT-based transport property calculations paired with ML models for simulated supercapacitors, batteries, and semiconductors across four manuscripts. | Python, DFT, OriginPro, TensorFlow, Scikit-Learn |
-| **Agentic Chat (n8n + Twilio)** | Automated messaging agent built with n8n and the Twilio API. Handles incoming chats, webhook state, tool calls, and conversation memory. | n8n, Twilio API, LLMs, Python |
-| **Diabetic Retinopathy Detection** | Deep learning model for grading retinal fundus images and spotting lesions, with preprocessing and class-imbalance handling. | Python, PyTorch, OpenCV |
-| **Hyperspectral Imaging** | Spectral-spatial feature extraction and dimensionality reduction for classifying high-dimensional hyperspectral data. | Python, Deep Learning, HSI |
-| **EV Charger Fleet Monitor** | Real-time telemetry and anomaly detection to flag spoofing and load attacks on EV charging networks. Won 1st Prize at Tamilathon. | Python, ML |
-| **Agentic AI & RAG** | Multi-step agent workflows and retrieval setups with basic evaluation for retrieval quality and latency. | Python, LLMs, RAG |
+| **UAV Security & Counter-UAS Analytics** | Analyzing next-generation drone defense: passive RF fingerprinting via STFT spectrograms and FHSS burst segmentation, adaptive anti-jamming, GNSS spoofing detection, and resilient link modeling for GPS-denied UAV swarms. | Python, Signal Processing, ML, Wireless Security |
+| **Supercapacitor ML & DFT Transport Modeling** | Coupled DFT-based transport property calculations with applied ML models across four active manuscripts for simulated supercapacitors, batteries, and semiconductor systems. | Python, DFT, OriginPro, TensorFlow, Scikit-Learn |
+| **Voice-Enabled Agentic Chatbot** | Working telephony voice agent integrating Twilio API with n8n workflow orchestration. Handles real-time speech-to-intent routing, webhook state management, deterministic tool calling, and persistent conversational memory. | n8n, Twilio API, LLMs, Python |
+| **Diabetic Retinopathy Detection** | End-to-end deep learning pipeline for automated grading and lesion localization on retinal fundus images, incorporating preprocessing normalization, class-imbalance handling, and confusion-matrix evaluation. | Python, PyTorch, OpenCV |
+| **Hyperspectral Imaging Analysis** | Spectral-spatial feature extraction and dimensionality reduction pipelines designed for high-dimensional hyperspectral data classification and anomaly segmentation. | Python, Deep Learning, HSI |
+| **EV Charger Fleet Defense** | Real-time telemetry ingestion and anomaly detection system defending EV charging networks against spoofing and load-manipulation attacks. Won 1st Prize at the Tamilathon Hackathon. | Python, ML, Real-Time Telemetry |
+| **Agentic AI & RAG Systems** | Autonomous multi-step agent workflows and hybrid retrieval pipelines built with structured evaluation to track retrieval precision, groundedness, and latency. | Python, LLMs, RAG, Vector Search |
 
 ---
 
