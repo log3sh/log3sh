@@ -25,29 +25,6 @@ Computer science researcher and systems builder working across radar signal proc
 
 <br/>
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <strong>5+</strong><br/>
-      <sub>Active manuscripts targeting <i>Advanced Materials</i>, <i>Nano Energy</i>, and top-tier venues</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>3,500+</strong><br/>
-      <sub>Raw radar datacubes processed offline for drone detection and tracking</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>1,000+</strong><br/>
-      <sub>Algorithmic problems solved on LeetCode</sub>
-    </td>
-    <td width="25%" valign="top">
-      <strong>1st</strong><br/>
-      <sub>Prize, Tamilathon (Agam Puram)</sub>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
 ---
 
 ### Selected Work
