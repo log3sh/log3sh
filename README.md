@@ -1,91 +1,75 @@
-<!-- Minimalist Header SVG (SF Pro / Helvetica style) -->
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Helvetica+Neue&weight=700&size=34&duration=1&pause=100000&color=F5F5F7&vCenter=true&width=600&height=52&lines=Logesh+LD" alt="Logesh LD" />
-</div>
+# Logesh LD
 
-<p>
-  <strong>羅德宸</strong> &nbsp;·&nbsp; Researcher & Systems Builder<br/>
-  <sub>Radar Signal Processing &nbsp;·&nbsp; UAV & Wireless Security &nbsp;·&nbsp; Scientific Machine Learning &nbsp;·&nbsp; Agentic AI</sub>
-</p>
+**羅德宸**  
+Computational Researcher · Systems Architect  
+Signal Processing · Adversarial Wireless RL · Physics-Informed ML · Autonomous Agent Systems
 
-<p>
-  <a href="https://in.linkedin.com/in/thelogesh">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/thelogesh/">LeetCode</a> &nbsp;·&nbsp;
-  <a href="https://orcid.org/0009-0005-0448-7789">ORCID</a> &nbsp;·&nbsp;
-  <a href="mailto:thelogace@gmail.com">Email</a>
-</p>
-
-<br/>
+[ORCID](https://orcid.org/0009-0005-0448-7789) · [LinkedIn](https://in.linkedin.com/in/thelogesh) · [LeetCode](https://leetcode.com/u/thelogesh/) · [Email](mailto:thelogace@gmail.com)
 
 ---
 
-<br/>
+### Research Statement
 
-Computer science researcher and systems builder working across radar signal processing, wireless security, scientific machine learning, and autonomous AI systems. I take analytical models from simulation and theory to deployed, measurable implementations.
-
-<br/>
+My work formalizes physical and adversarial constraints directly into learning and signal-processing architectures. I focus on eliminating the gap between analytical simulation and deterministic deployment across coherent radar DSP, decentralized multi-agent wireless defense, DFT-informed materials modeling, and structured agentic orchestration.
 
 ---
 
-### Selected Work
+### Manuscripts & Active Research
 
-<br/>
+**5+ Manuscripts in Preparation** · *Target venues: Advanced Materials, Nano Energy, Materials Today, Materials Today Physics*
 
-**01 &nbsp; Offline Radar Signal Processing & Tracking Engine**  
-Browser-based radar datacube viewer engineered for offline drone detection and trajectory tracking across 3,500+ raw `.npy` captures. Replaces static thresholding with an adaptive DSP pipeline featuring 4-term Blackman-Harris windowing, MTI clutter rejection, 2D OS/GO/CA-CFAR dynamic thresholding, Angle of Arrival (AoA) estimation, and 2D Kalman / α-β single-target tracking.  
-<sub>`JavaScript` &nbsp; `DSP` &nbsp; `2D CFAR` &nbsp; `Kalman Filtering` &nbsp; `AoA Estimation`</sub>
+**01 · Physics-Informed ML for Energy Storage Materials**  
+Coupling Density Functional Theory (DFT) electronic and transport descriptors with non-parametric Gaussian Processes and ensemble regressors to model supercapacitors, thin films, and flexible devices. Uses SHAP/PCA feature attribution and Dunn power-law decomposition to separate diffusion-controlled intercalation from surface-capacitive charge storage across varying electrochemical regimes.
 
-<br/>
-
-**02 &nbsp; Anti-Jamming in UAV Swarms**  
-Multi-receiver simulation environment evaluating decentralized communication resilience under adversarial jamming. Benchmarked Dueling-DQN, A2C, PPO, SAC, and 5-client Federated Learning (FL-DDQN) across throughput and convergence metrics.  
-<sub>`Python` &nbsp; `Deep Reinforcement Learning` &nbsp; `Federated Learning` &nbsp; `Simulation`</sub>
-
-<br/>
-
-**03 &nbsp; Scientific ML & DFT Transport Modeling**  
-Physics-informed machine learning framework coupling Density Functional Theory (DFT) transport descriptors with predictive modeling for simulated supercapacitors and thin-film energy materials. Incorporates SHAP/PCA interpretability and Dunn power-law decomposition across 5+ active manuscripts targeting *Advanced Materials* and *Nano Energy*.  
-<sub>`Python` &nbsp; `DFT` &nbsp; `Scikit-Learn` &nbsp; `TensorFlow` &nbsp; `SHAP` &nbsp; `PCA` &nbsp; `OriginPro`</sub>
-
-<br/>
-
-**04 &nbsp; Agam Puram**  
-End-to-end multilingual AI platform engineered for accessible, voice-first user interaction. Awarded 1st Prize at Tamilathon.  
-<sub>`AI/ML` &nbsp; `Voice Interfaces` &nbsp; `NLP` &nbsp; `Full-Stack`</sub>
-
-<br/>
-
-**05 &nbsp; Agentic AI & RAG Systems**  
-Automated text-based workflows connecting `n8n` with the Twilio API and hybrid Retrieval-Augmented Generation (RAG) pipelines, built with structured evaluation for retrieval precision, groundedness, and latency.  
-<sub>`n8n` &nbsp; `Twilio API` &nbsp; `RAG` &nbsp; `LLMs` &nbsp; `Python` &nbsp; `JavaScript`</sub>
-
-<br/>
+**02 · Decentralized Anti-Jamming in UAV Swarms**  
+Formulated an expanded 20×20 multi-receiver simulation environment to study communication resilience under dynamic jamming. Benchmarked value-based, actor-critic, and policy-gradient baselines (Dueling-DQN, A2C, PPO, SAC) against a 5-client Federated Learning architecture (FL-DDQN) over 1,000 episodes to quantify convergence stability, interference evasion, and throughput trade-offs without centralized single points of failure.
 
 ---
 
-### Technical Stack
+### Engineering & Systems
 
-| Domain | Technologies |
+**03 · Offline Radar Signal Processing & Tracking Engine**  
+Architected a browser-native radar datacube viewer processing 3,500+ raw `.npy` captures offline. Replaced static thresholding with a multi-stage adaptive DSP pipeline: 4-term Blackman-Harris windowing, MTI clutter rejection, 2D OS/GO/CA-CFAR dynamic thresholding with temporal persistence, Dual-RX coherence gating, 3×3 Angle of Arrival (AoA) estimation, and 2D Kalman / α-β single-target trajectory tracking.  
+`JavaScript` `DSP` `2D CFAR` `AoA Estimation` `Kalman Filtering`
+
+**04 · Agam Puram**  
+End-to-end multilingual AI platform engineered for low-latency, voice-first interaction. Awarded **1st Prize** at Tamilathon.  
+`AI/ML` `Voice Interfaces` `NLP` `Full-Stack`
+
+**05 · Agentic AI & RAG Systems**  
+Autonomous text-based orchestration pipelines integrating `n8n`, Twilio API, and hybrid Retrieval-Augmented Generation (RAG) with deterministic tool calling and structured evaluation for retrieval precision, groundedness, and latency.  
+`n8n` `Twilio API` `RAG` `LLMs` `Python` `JavaScript`
+
+---
+
+### Technical Environment
+
+| Layer | Methods, Frameworks & Tooling |
 | :--- | :--- |
-| **Scientific Computing & ML** | Python, NumPy, Pandas, SciPy, Scikit-Learn, TensorFlow, SHAP, PCA, OriginPro |
-| **Signal Processing & RL** | JavaScript, 2D CFAR, Blackman-Harris Windowing, MTI, AoA Estimation, Kalman / α-β Filtering, Dueling-DQN, A2C, PPO, SAC, Federated Learning |
-| **AI & Automation** | n8n, Twilio API, RAG, LLMs |
-| **Environment** | Git, GitHub, VS Code, Google Colab |
+| **Core Languages** | Python, JavaScript |
+| **Scientific ML & DFT** | TensorFlow, Scikit-Learn, NumPy, Pandas, SciPy, Gaussian Processes (ARD RBF), SHAP, PCA, DFT Transport Descriptors, OriginPro |
+| **Radar & Signal Processing** | 2D OS/GO/CA-CFAR, Blackman-Harris Windowing, MTI Clutter Rejection, Dual-RX Coherence, 3×3 AoA Estimation, 2D Kalman / α-β Filters |
+| **Reinforcement Learning** | Dueling-DQN, A2C, PPO, SAC, Federated Learning (FL-DDQN) |
+| **Agentic Systems & Infra** | n8n, Twilio API, Hybrid RAG, LLMs, Git, GitHub, VS Code, Google Colab |
 
-<br/>
+---
+
+### Benchmarks & Recognition
+
+* **1st Prize**, Tamilathon (Agam Puram)
+* **1,000+ algorithmic problems** solved on LeetCode (`thelogesh`)
+* **ORCID:** `0009-0005-0448-7789`
 
 ---
 
 ### Education
 
 **National Chung Cheng University (CCU), Taiwan**  
-<sub>Exchange Student, Department of Computer Science & Information Engineering &nbsp;·&nbsp; Aug 2026 to Jan 2027</sub>
+Exchange Student, Department of Computer Science & Information Engineering · *Aug 2026 to Jan 2027*
 
 **SRM Institute of Science & Technology, India**  
-<sub>B.Tech, Computer Science & Engineering &nbsp;·&nbsp; 2023 to 2027</sub>
-
-<br/>
+B.Tech, Computer Science & Engineering · *2023 to 2027*
 
 ---
 
-<sub>Languages: English, Tamil, Mandarin, Vietnamese, Bahasa &nbsp;·&nbsp; <a href="mailto:thelogace@gmail.com">thelogace@gmail.com</a></sub>
+<sub>Languages: English · Tamil · Mandarin · Vietnamese · Bahasa &nbsp;|&nbsp; <a href="mailto:thelogace@gmail.com">thelogace@gmail.com</a></sub>
