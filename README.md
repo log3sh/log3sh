@@ -1,9 +1,3 @@
-# Logesh LD (羅德宸)
-
-[ORCID](https://orcid.org/0009-0005-0448-7789) / [LinkedIn](https://in.linkedin.com/in/thelogesh) / [LeetCode](https://leetcode.com/u/thelogesh/) / [Email](mailto:thelogace@gmail.com)
-
----
-
 ### Research
 
 **Physics-Informed ML for Energy Storage Materials**  
@@ -17,19 +11,19 @@
 ### Systems
 
 **Offline Radar DSP & Tracking Engine**  
-3,500+ `.npy` datacubes. Blackman-Harris, MTI, 2D OS/GO/CA-CFAR, Dual-RX coherence, 3×3 AoA, 2D Kalman / α-β tracking. `JavaScript`
+3,500+ .npy datacubes. Blackman-Harris, MTI, 2D OS/GO/CA-CFAR, Dual-RX coherence, 3×3 AoA, 2D Kalman / α-β tracking. JavaScript.
 
 **Agam Puram**  
 Multilingual voice-first AI platform. 1st Prize, Tamilathon.
 
 **Agentic AI & RAG**  
-`n8n`, Twilio API, hybrid RAG, retrieval evaluation.
+n8n, Twilio API, hybrid RAG, retrieval evaluation.
 
 ---
 
 ### Environment
 
-| | |
+| Domain | Stack |
 | :--- | :--- |
 | **Languages** | Python, JavaScript |
 | **ML & DFT** | TensorFlow, Scikit-Learn, NumPy, Pandas, SciPy, SHAP, PCA, OriginPro |
@@ -45,4 +39,4 @@ Multilingual voice-first AI platform. 1st Prize, Tamilathon.
 
 ---
 
-<sub>1,000+ LeetCode · ORCID `0009-0005-0448-7789`</sub>
+<sub>1,000+ LeetCode · ORCID [0009-0005-0448-7789](https://orcid.org/0009-0005-0448-7789)</sub>
