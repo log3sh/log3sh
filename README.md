@@ -1,23 +1,23 @@
 ### Research
 
-**Physics-Informed ML for Energy Storage Materials**  
-5+ manuscripts (*Advanced Materials*, *Nano Energy*, *Materials Today*). DFT transport descriptors, Gaussian Processes, SHAP/PCA, Dunn power-law decomposition.
+**Physics-Informed Machine Learning**  
+DFT transport descriptors, Gaussian Processes, SHAP/PCA attribution, and Dunn power-law decomposition for energy storage systems. Manuscripts in preparation (*Advanced Materials*, *Nano Energy*, *Materials Today*).
 
-**Decentralized Anti-Jamming in UAV Swarms**  
-20×20 multi-receiver simulation. Dueling-DQN, A2C, PPO, SAC, 5-client FL-DDQN over 1,000 episodes.
+**Adversarial Wireless Security**  
+Decentralized anti-jamming for multi-receiver UAV swarms. Comparative evaluation of value-based, actor-critic, and federated reinforcement learning policies (Dueling-DQN, A2C, PPO, SAC, FL-DDQN).
 
 ---
 
 ### Systems
 
-**Offline Radar DSP & Tracking Engine**  
-3,500+ .npy datacubes. Blackman-Harris, MTI, 2D OS/GO/CA-CFAR, Dual-RX coherence, 3×3 AoA, 2D Kalman / α-β tracking. JavaScript.
+**Offline Radar Signal Processing**  
+Browser-native CN0566 datacube pipeline. Blackman-Harris windowing, MTI clutter rejection, 2D OS/GO/CA-CFAR detection, Dual-RX coherence gating, 3×3 AoA estimation, and 2D Kalman / α-β tracking. JavaScript.
 
 **Agam Puram**  
 Multilingual voice-first AI platform. 1st Prize, Tamilathon.
 
-**Agentic AI & RAG**  
-n8n, Twilio API, hybrid RAG, retrieval evaluation.
+**Agentic Orchestration & RAG**  
+Deterministic n8n and Twilio API workflows with hybrid retrieval-augmented generation and structured evaluation.
 
 ---
 
@@ -39,4 +39,4 @@ n8n, Twilio API, hybrid RAG, retrieval evaluation.
 
 ---
 
-<sub>1,000+ LeetCode · ORCID [0009-0005-0448-7789](https://orcid.org/0009-0005-0448-7789)</sub>
+<sub>[LeetCode](https://leetcode.com/u/thelogesh/) (1,000+ Solved) · ORCID [0009-0005-0448-7789](https://orcid.org/0009-0005-0448-7789)</sub>
